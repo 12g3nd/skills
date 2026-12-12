@@ -1,0 +1,17 @@
+{
+  "name": "12g3nd",
+  "owner": {
+    "name": "Srihith Jarabana",
+    "url": "https://design.jarabana.com"
+  },
+  "description": "Srihith's agent skills, as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "srihith",
+      "source": "./",
+      "description": "Design skills that follow Srihith's written taste, floor, and workflow, so agents make pages that do not look generated.",
+      "category": "design",
+      "keywords": ["design", "ui", "taste", "ai-tells"]
+    }
+  ]
+}

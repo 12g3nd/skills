@@ -1,0 +1,21 @@
+{
+  "name": "srihith",
+  "version": "0.1.0",
+  "description": "Srihith's design skills: set up a project, design a page as its own world, critique it, remove the AI tells, verify it, and ask how he would decide.",
+  "author": {
+    "name": "Srihith Jarabana",
+    "url": "https://design.jarabana.com"
+  },
+  "homepage": "https://design.jarabana.com/guide/",
+  "repository": "https://github.com/12g3nd/skills",
+  "license": "MIT",
+  "keywords": ["design", "ui", "taste", "ai-tells", "critique", "workflow"],
+  "skills": [
+    "./skills/design/ask-srihith",
+    "./skills/design/set-up-design",
+    "./skills/design/design-page",
+    "./skills/design/critique",
+    "./skills/design/detell",
+    "./skills/design/verify-design"
+  ]
+}
