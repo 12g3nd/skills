@@ -1,6 +1,6 @@
 ---
 name: verify-design
-description: Check that a design change is actually finished before Srihith sees it. Looks at the real page in a browser at his sizes (laptop, 393px phone, 3440x1440 ultrawide), both themes, and reduced motion, then works through interactions, states, stability, performance, console, and the tells checker, and reports what ran and what did not. Use before saying a design change is done, or when asked to verify, QA, or check a page.
+description: Check that a design change is actually finished before Srihith sees it. Looks at the real page in a browser at his sizes (laptop, 393px phone, 3440x1440 ultrawide), both themes, and reduced motion, then works through interactions, states, stability, performance, console, and the tells checker, and reports what ran and what did not. Use before saying a design change is done, and whenever asked to verify, QA, or check a page or design change, including "verify it in a browser" or "check it before you tell me it is done".
 ---
 
 # Verify a design

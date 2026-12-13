@@ -1,6 +1,6 @@
 ---
 name: ask-srihith
-description: Answer a design question the way Srihith would, from his written taste, floor, and workflow, or say which srihith skill fits the situation. Use when an agent mid-task needs a design call it would otherwise stop and ask him for (which face, is this a tell, should this be a card, can this texture repeat), when someone asks "what would Srihith do" or "would SJ like this", or when someone asks which srihith skill to use. Says plainly when the guide does not cover the question.
+description: Answer a design question the way Srihith would, from his written taste, floor, and workflow, and route to the right srihith skill. Always use it when someone asks which srihith skill (or which of his design skills) to use for a situation. Also use when an agent mid-task needs a design call it would otherwise stop and ask him for (which face, is this a tell, should this be a card, can this texture repeat), or when someone asks "what would Srihith do" or "would SJ like this". Says plainly when the guide does not cover the question.
 ---
 
 # Ask Srihith
